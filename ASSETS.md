@@ -13,14 +13,27 @@ Supplied by the client for use on the site. Cropped and exported to WebP (slides
 | `hs-blocks`, `m-block-6`, `m-block-8` | stacks of solid concrete blocks | iPhone photos |
 | `hs-quarry`, `m-foundation` | excavator on quarried stone | WhatsApp photo 1280×960 |
 | `hs-foundation`, `m-foundation` | pile of foundation-size granite stone — captioned "Foundation size stone" in the client's chat | IMG_5763 (iPhone ProRAW DNG) |
-| `m-cobble` | circular-pattern cobble paving, cropped square; client's reference picture captioned "Cobble stone for parking" — **origin unconfirmed, probably not their own photo** | chat screenshot 1179×1253 |
-| `m-granite` | stacked 2×2 ft granite slabs | WhatsApp photo 719×1280 |
+| `m-6mm` | pile of 6 mm crushed stone beside the blue plant building and conveyor, cropped square | IMG_5737 (iPhone) |
+| `m-granite` | stacked 2×2 ft granite slabs (Granite Slabs card) | WhatsApp photo 719×1280 |
 | `m-sand-2x` | damp washed sand stockpile; used for **both** double-wash and triple-wash cards per the client's note | screenshot 1320×854 — **confirm it is the owner's photo** |
 | `stone-aura.vcf` | vCard for the "Save contact" buttons | generated |
 
 Not yet used: crane/gantry photo (granite block handling).
 
-**Still needed from the client** (named in their chat, not received): `IMG_5737.DNG` (6 mm) and the "GSB wet mix" photo (grey gravel pile by a green wall). Until then the 6 mm and GSB cards use stock `p-6mm` / `p-gsb`.
+**Still needed from the client** (named in their chat, not received): the "GSB wet mix" photo (grey gravel pile by a green wall). Until then the GSB card uses stock `p-gsb`.
+
+## User-supplied illustrative photos (source and licence not confirmed)
+Supplied by the client in chat as illustrative imagery. Source and licence are **unknown**: confirm both before publishing, then add a credit to the footer. They are labelled "illustrative" on the site.
+
+| Files | Used on | Notes |
+|---|---|---|
+| `ill-driveway-480/800` | Cobble Stone card | paved driveway with stone slabs and grass joints (not cobble) |
+| `ill-quarry-1200/2400` | About section image (after the hero), in place of the mountain quarry photo | stone quarry with trucks and a crane; source image is 739×415, so both sizes are upscales |
+| `m-40mm-480/800` | 40 mm jally card | grey angular crushed-stone pile, cropped square; client-supplied picture captioned "40 mm" in chat (source image ~500 px, so the 800 px file is an upscale) |
+
+`app-residential-900` (Residential construction) and `app-paving-900` (Paving & parking) and `app-commercial-900` (Commercial projects, 534 px source, upscaled) are client-supplied photos in chat, with source and licence unconfirmed; the paving one is an upscale of a 414 px image.
+
+Not used yet: one construction photo (concrete block wall) that was supplied with them.
 
 ## Stock
 All other photography on the site is **illustrative stock**, not Stone Aura's own quarry, plant, machinery, staff or projects. The site labels it that way in the hero ("Illustrative footage"), on the About image, in the materials and process notes, and in the footer credits.
