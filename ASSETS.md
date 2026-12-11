@@ -95,3 +95,5 @@ Instrument Serif, Manrope and Space Grotesk, all under the SIL Open Font License
 Cards `m-20mm`, `m-12mm`, `p-gsb` (GSB wet mix), `m-40mm` and `ill-driveway` (cobble stone) were replaced with five new client-supplied photos (square crops, 480/800 WebP). Source and licence of the 45 mm close-up and cobble photos are unconfirmed.
 
 `a-concrete` (Concrete & foundations tile) replaced 2026-12-11 with Pexels photo 19408681, "Men Building a Foundation" by Mehmet Turgut Kirkgoz — https://www.pexels.com/photo/men-building-a-foundation-19408681/ (Pexels licence). Illustrative stock, not Stone Aura's own site.
+
+`a-roads` (Roads & infrastructure tile) replaced 2026-12-11 with Pexels photo 8809464, "Yellow Heavy Equipment Grading a Dirt Road" (Construccion Total) — https://www.pexels.com/photo/yellow-heavy-equipment-grading-a-dirt-road-8809464/ (Pexels licence). The Walls & masonry tile (`a-masonry`) was removed from the Applications grid.
