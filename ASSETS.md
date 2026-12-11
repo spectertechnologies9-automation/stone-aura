@@ -89,3 +89,7 @@ Instrument Serif, Manrope and Space Grotesk, all under the SIL Open Font License
 ## Removed from the site
 - The previous AI-generated set (330–650 px product thumbnails and others) and the earlier Higgsfield portrait hero. Both are kept locally in `_work/retired-assets-img/` but no longer used.
 - The owner-uploaded screenshots (Google Lens overlays and unclear rights). They're kept locally in `_work/uploads/`.
+
+
+## Update 2026-12-11
+Cards `m-20mm`, `m-12mm`, `p-gsb` (GSB wet mix), `m-40mm` and `ill-driveway` (cobble stone) were replaced with five new client-supplied photos (square crops, 480/800 WebP). Source and licence of the 45 mm close-up and cobble photos are unconfirmed.
